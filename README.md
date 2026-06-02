@@ -239,6 +239,3 @@ for pricing strategy decisions.
 5. On Page 4, drag the Price Adjustment slider to simulate 
    pricing scenarios
 
----
-
-## 📁 Repository Structure
